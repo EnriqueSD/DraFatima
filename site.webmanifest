@@ -1,0 +1,18 @@
+{
+  "name": "Dra. Fátima Soriano · Alergología e Inmunología Clínica",
+  "short_name": "Dra. Fátima Soriano",
+  "description": "Alergóloga e inmunóloga clínica en Hermosillo, Sonora. Test de alergias e inmunoterapia personalizada.",
+  "lang": "es-MX",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#16B5C9",
+  "icons": [
+    {
+      "src": "img/Logo-DraFatima.png",
+      "sizes": "670x674",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

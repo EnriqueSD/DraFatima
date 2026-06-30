@@ -1,0 +1,6 @@
+# robots.txt — Dra. Fátima Soriano
+# Reemplaza el dominio por el real cuando publiques el sitio.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.drafatimasoriano.com/sitemap.xml
